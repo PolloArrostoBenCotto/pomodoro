@@ -1,2 +1,2 @@
 cd /d "%~dp0"
-python -m uvicorn main:app --reload
+python -m uvicorn mainlocal:app --reload

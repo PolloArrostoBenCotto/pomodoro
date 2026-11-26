@@ -1,10 +1,10 @@
 import os
 from pathlib import Path
 
-from fastapi import FastAPI, Request
-from fastapi.responses import FileResponse, HTMLResponse
-from fastapi.staticfiles import StaticFiles
-from fastapi.templating import Jinja2Templates
+from fastapi import FastAPI, Request #type: ignore
+from fastapi.responses import FileResponse, HTMLResponse #type: ignore
+from fastapi.staticfiles import StaticFiles #type: ignore
+from fastapi.templating import Jinja2Templates #type: ignore
 
 
 BASE_DIR = Path(__file__).parent
@@ -19,4 +19,3 @@ async def home(request: Request):
         "index.html",
         {"request": request},
     )
-
