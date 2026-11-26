@@ -15,7 +15,12 @@ templates = Jinja2Templates(directory=BASE_DIR / "templates")
 
 @app.get("/", response_class=HTMLResponse)
 async def home(request: Request):
-    return templates.TemplateResponse(
-        "index.html",
-        {"request": request},
-    )
+    return templates.TemplateResponse("index.html", {"request": request},)
+
+@app.get("/Pomo", response_class=HTMLResponse)
+async def Pomo(request: Request):
+    return templates.TemplateResponse("Pomo.html",{"request": request},)
+
+@app.get("/Chrono", response_class=HTMLResponse)
+async def Chrono(request: Request):
+    return templates.TemplateResponse("Chrono.html",{"request": request},)

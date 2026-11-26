@@ -40,6 +40,24 @@ footer {
 
 a { color: inherit; text-underline-offset: 3px; }
 
+.header {
+  display: block;
+  padding: 24px;
+  font-size: 1rem;
+  font-family: 'body';
+  text-align: center;
+}
+
+.header a {
+  text-decoration: none;
+}
+
+.header a:hover {
+  text-decoration: underline;
+  transition: all .2s ease;
+  cursor: pointer;
+}
+
 .container {
   width: min(1080px, calc(100% - 40px));
   margin: auto;
