@@ -16,10 +16,10 @@
                 <a href="/Chrono">Chronometer</a>
             </div>
             <div class="container hero">
-                <h1>25:00</h1>
+                <h1>0:00</h1>
                 <a class="prog"></a>
                 <div class="controls">
-                    <a class="button" onclick="ManagePomo()">Start</a>
+                    <a class="button" onclick="ManageChrono()">Start</a>
                     <a class="button" onclick="PausePomoLong()">Pause</a>
                     <a class="button" onclick="RestartPomoLong()" id="restart">Restart</a>
                 </div>
@@ -45,7 +45,7 @@
     function PomoLong() {
         clearInterval(timer);
         phase = 'work';
-        mins = 25;
+        mins = 0;
         secs = 0;
         document.querySelector('h1').textContent = `${mins}:${secs < 10 ? '0' : ''}${secs}`;
         timer = setInterval(updateTimer, second);
@@ -68,7 +68,7 @@
 
     function RestartPomoLong() {
         clearInterval(timer);
-        mins = 25;
+        mins = 0;
         secs = 0;
         document.querySelector('h1').textContent = `${mins}:${secs < 10 ? '0' : ''}${secs}`;
         document.getElementById("restart").style.visibility="hidden";
