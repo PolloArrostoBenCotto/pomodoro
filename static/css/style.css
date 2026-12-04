@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'body';
-  src: url('/static/fonts/body.ttf') format('truetype');
+  src: url('/static/fonts/body2.ttf') format('truetype');
 }
 
 @font-face {
@@ -19,7 +19,7 @@ html { scroll-behavior: smooth; }
 body {
   font-family: 'body';
   margin: 0;
-  color: #fff;
+  color: #7d7592;
   background: #111;
   line-height: 1.5;
 }
@@ -35,21 +35,16 @@ body::before {
 main,
 footer {
   position: relative;
-  mix-blend-mode: difference;
+  mix-blend-mode: multiply;
 }
-
-a { color: inherit; text-underline-offset: 3px; }
 
 .header {
-  display: block;
-  padding: 24px;
-  font-size: 1rem;
+  display: grid-lanes, 2fr;
+  font-size: 2rem;
   font-family: 'body';
   text-align: center;
-}
-
-.header a {
-  text-decoration: none;
+  padding-top: 200px;
+  mix-blend-mode: multiply;
 }
 
 .header a:hover {
@@ -68,8 +63,7 @@ a { color: inherit; text-underline-offset: 3px; }
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-height: calc(100vh - 80px);
-  padding: 80px 0px 32px;
+  padding: 80px 0 72px;
 }
 
 .prog {
@@ -87,8 +81,6 @@ a { color: inherit; text-underline-offset: 3px; }
   justify-content: center;
   padding: 80px 20px 32px;
 }
-
-.controls a { color: inherit; text-underline-offset: 3px; }
 
 .controls a:hover {
   background-color: white;
@@ -110,7 +102,6 @@ h1 {
   padding: 11px 17px;
   margin: 0.5rem 1rem;
   border: 1px solid currentColor;
-  color: inherit;
   text-decoration: none;
   border-radius: 10px;
   font-size: .92rem;
@@ -121,12 +112,10 @@ h1 {
   opacity: .72;
   border: 1px solid white;
   background-color: currentColor;
-  color: inherit;
 }
 
 footer {
   padding: 24px 0 36px;
-  color: inherit;
   font-size: .65rem;
   text-align: center;
 }
