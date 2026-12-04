@@ -5,7 +5,7 @@
 
 @font-face {
   font-family: 'number';
-  src: url('/static/fonts/body2.ttf') format('truetype');
+  src: url('/static/fonts/main2.ttf') format('truetype');
 }
 
 :root {
@@ -89,7 +89,7 @@ footer {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 80px 20px 32px;
+  padding: 40px 20px 32px;
   text-shadow: 0 0 2px #fff, 0 0 5px #929292;
 }
 
@@ -127,7 +127,7 @@ h1 {
 
 footer {
   padding: 24px 0 36px;
-  font-size: 1rem;
+  font-size: 1.5rem;
   text-align: center;
   text-shadow: 0 0 2px #fff, 0 0 5px #929292;
 }
