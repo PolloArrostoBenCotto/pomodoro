@@ -5,10 +5,12 @@
 
 @font-face {
   font-family: 'number';
-  src: url('/static/fonts/Number.ttf') format('truetype');
+  src: url('/static/fonts/body2.ttf') format('truetype');
 }
 
 :root {
+  --colorA: #dedce4;
+  --colorB: #111;
   --line: rgba(255, 255, 255, .7);
 }
 
@@ -19,9 +21,10 @@ html { scroll-behavior: smooth; }
 body {
   font-family: 'body';
   margin: 0;
-  color: #7d7592;
-  background: #111;
+  color: var(--colorA);
+  background: var(--colorB);
   line-height: 1.5;
+  text-shadow: 0 0 10px #fff, 0 0 30px #929292;
 }
 
 body::before {
@@ -35,7 +38,7 @@ body::before {
 main,
 footer {
   position: relative;
-  mix-blend-mode: multiply;
+  mix-blend-mode: additive;
 }
 
 .header {
@@ -44,7 +47,14 @@ footer {
   font-family: 'body';
   text-align: center;
   padding-top: 200px;
-  mix-blend-mode: multiply;
+  color: var(--colorA);
+  mix-blend-mode: additive;
+}
+
+.header a {
+  color: inherit;
+  text-decoration: none;
+  text-shadow: 0 0 2px #fff, 0 0 5px #929292;
 }
 
 .header a:hover {
@@ -80,11 +90,13 @@ footer {
   align-items: center;
   justify-content: center;
   padding: 80px 20px 32px;
+  text-shadow: 0 0 2px #fff, 0 0 5px #929292;
 }
 
 .controls a:hover {
-  background-color: white;
-  color: black;
+  background-color: #fff;
+  color: var(--colorB);
+  box-shadow: 0 0 10px #fff, 0 0 20px #929292;
 }
 
 h1 {
@@ -104,20 +116,20 @@ h1 {
   border: 1px solid currentColor;
   text-decoration: none;
   border-radius: 10px;
-  font-size: .92rem;
+  font-size: 2rem;
   transition: all .1s ease;
 }
 
 .button:hover { 
   opacity: .72;
-  border: 1px solid white;
-  background-color: currentColor;
+  border: 1px solid var(--colorA);
 }
 
 footer {
   padding: 24px 0 36px;
-  font-size: .65rem;
+  font-size: 1rem;
   text-align: center;
+  text-shadow: 0 0 2px #fff, 0 0 5px #929292;
 }
 
 @media (max-width: 680px) {
