@@ -121,7 +121,10 @@
     }
 
     function ManagePomo() {
-        if (sessionActive) return;
+        if (sessionActive) {
+            timer = setInterval(updateTimer, second);
+            return ;
+        };
         sessionActive = true;
         longfinish = 0;
         document.querySelector('.prog').innerHTML += '&#9671;';

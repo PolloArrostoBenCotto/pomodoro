@@ -22,6 +22,7 @@
                     <a class="button" onclick="ManageChrono()">Start</a>
                     <a class="button" onclick="PausePomoLong()">Pause</a>
                     <a class="button" onclick="RestartPomoLong()" id="restart">Restart</a>
+                    <a class="button" onclick="ShortBreak()" id="break">Break</a>
                 </div>
             </div>
 
@@ -33,6 +34,7 @@
     let mins = 0;
     let secs = 0;
     let timer;
+    let candy = 0;
     let longfinish = 0;
     let pause = false;
     let second = 1000;
@@ -41,6 +43,8 @@
     document.querySelector('.prog').innerHTML = '';
     document.getElementById("restart").style.visibility="hidden";
     document.getElementById("restart").style.display="none";
+    document.getElementById("break").style.visibility="hidden";
+    document.getElementById("break").style.display="none";
 
     function PomoLong() {
         clearInterval(timer);
@@ -100,10 +104,19 @@
             document.getElementById("restart").style.visibility="visible";
             document.getElementById("restart").style.display="inherit";
         }
+        if (mins == 25) {
+            candy++;
+            progress.innerHTML += '&#9672;';
+            document.getElementById("break").style.visibility="visible";
+            document.getElementById("break").style.display="inherit";
+        }
     }
 
     function ManageChrono() {
-        if (sessionActive) return;
+        if (sessionActive) {
+            timer = setInterval(updateTimer, second);
+            return ;
+        };
         sessionActive = true;
         longfinish = 0;
         document.querySelector('.prog').innerHTML += '&#9671;';
